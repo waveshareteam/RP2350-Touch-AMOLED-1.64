@@ -1,0 +1,13 @@
+**/.vscode/
+**/.idea/
+**/build/
+**/__pycache__/
+.claude/
+.cursor/
+.codex/
+.gemini/
+.windsurf/
+.continue/
+.roo/
+.cline/
+.aider*
