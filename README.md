@@ -58,3 +58,7 @@ The C examples use Pico SDK 2.2.0 or later, the Arm toolchain and CMake 3.27 or 
 ## 🤝 Support
 
 - [Waveshare support](https://service.waveshare.com/)
+
+## 📄 License
+
+The repository uses [Apache License 2.0](LICENSE). Files and bundled components with their own license notices are covered by those notices.

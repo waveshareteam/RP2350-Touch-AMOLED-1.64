@@ -58,3 +58,7 @@ C 示例使用 Pico SDK 2.2.0 或更高版本、Arm 工具链和 CMake 3.27 或�
 ## 🤝 支持
 
 - [微雪技术支持](https://www.waveshare.net/wiki/RP2350-Touch-AMOLED-1.64#技术支持)
+
+## 📄 许可证
+
+本仓库采用 [Apache License 2.0](LICENSE)。带有独立许可声明的文件和随附组件适用各自的许可证。
